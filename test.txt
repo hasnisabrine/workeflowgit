@@ -1,4 +1,7 @@
 ligne 1
 ligne 2
 ligne A
-ligne B 
+ligne BB 
+
+ligne ajouter mybranch 1
+ligne ajouter mybranch 2
